@@ -1,0 +1,1042 @@
+/* 全區 */
+/* text style */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+small {
+    margin: 0;
+}
+
+h1 {
+    font-size: 56px;
+    line-height: 140%;
+    letter-spacing: 2%;
+}
+
+h2 {
+    font-size: 36px;
+    line-height: 120%;
+    letter-spacing: 2%;
+}
+
+h3 {
+    font-size: 28px;
+    line-height: 120%;
+    letter-spacing: 7%;
+}
+
+h4 {
+    font-size: 24px;
+    line-height: 150%;
+    letter-spacing: 5%;
+}
+
+h5 {
+    font-size: 20px;
+    line-height: 130%;
+    letter-spacing: 4%;
+}
+
+h6 {
+    font-size: 18px;
+    line-height: 130%;
+    letter-spacing: 4%;
+}
+
+p {
+    font-size: 14px;
+    line-height: 160%;
+    letter-spacing: 4%
+}
+
+small {
+    font-size: 12px;
+    line-height: 160%;
+    letter-spacing: 4%;
+}
+
+/* text style end */
+
+
+:root {
+    /* color style */
+    /* primary */
+    --primary-50: #FDEDEA;
+    --primary-100: #F9BFB3;
+    --primary-200: #F6A292;
+    --primary-300: #F38670;
+    --primary-400: #F1694F;
+    --primary-500: #EE4D2D;
+    --primary-600: #D63718;
+    --primary-700: #A2341F;
+    --primary-800: #7C2817;
+    --primary-900: #561C10;
+
+    /* gray */
+    --gray-50: #f3f4f6;
+    --gray-100: #cacaca;
+    --gray-200: #9d9d9d;
+    --gray-300: #7e7e7e;
+    --gray-400: #606060;
+    --gray-500: #424242;
+    --gray-600: #373737;
+    --gray-700: #2d2d2d;
+    --gray-800: #222222;
+    --gray-900: #181818;
+
+    /* green */
+    --green-: #00c456;
+
+    /* white */
+    --white-: #ffffff;
+
+    /* background */
+    --background-: #f5f5f7;
+
+    /* linear */
+    --linear-primary: linear-gradient(90deg, #ee4d2d, #eee82d);
+    /* color style end */
+
+
+    /* padding */
+    --padding-x: 32px;
+    --padding-y: 80px;
+
+    /* border-radius */
+    --button-border-radius: 8px;
+    --card-border-radius: 16px;
+
+    /* spacing system */
+    --space-s: 12px;
+    --space-m: 24px;
+    --space-l: 36px;
+    --space-xl: 48px;
+    --space-xxl: 60px;
+
+}
+
+
+body {
+    margin: 0;
+    background-color: var(--background-);
+}
+
+.container {
+    padding: 0 var(--padding-x);
+}
+
+.button {
+    border-radius: var(--button-border-radius);
+}
+
+/* 全區結束 */
+
+
+/* 電腦版 */
+@media (min-width: 1024px) {
+
+    /* header */
+    header {
+        height: 96px;
+        background-color: var(--white-);
+        box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.05);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 var(--padding-x);
+        position: relative;
+        z-index: 1;
+    }
+
+    .logo {
+        height: 28px;
+    }
+
+    .menu-icon {
+        display: flex;
+        align-items: center;
+        gap: var(--space-m);
+    }
+
+    .user {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .user-picture img {
+        height: 28px;
+        width: 28px;
+        border-radius: 50px;
+        object-fit: cover;
+    }
+
+    .mobile-menu-icon{
+        display: none;
+    }
+
+    /* header end */
+
+
+    .main-layout {
+        display: flex;
+    }
+
+    /* sidebar */
+    .sidebar {
+        padding: 48px var(--padding-x);
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-m);
+        background-color: var(--white-);
+        width: 40px;
+    }
+
+    .sidebar svg {
+        padding: 8px;
+        background-color: var(--white-);
+        border-radius: var(--button-border-radius);
+    }
+
+    .sidebar svg:hover {
+        background-color: var(--primary-50);
+        color: var(--primary-500);
+    }
+
+    .sidebar-content {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-s);
+    }
+
+    /* sidebar end */
+
+    .main-layout-column {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    /* hero */
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--space-xxl);
+        padding: var(--padding-y) var(--padding-x);
+        text-align: center;
+        flex: 1;
+        /* 告訴瀏覽器：「這個元素自動撐滿父容器剩下的空間，並可以收縮」。 */
+    }
+
+    .hero h1 {
+        background: var(--linear-primary);
+        /* 漸層背景 */
+        -webkit-background-clip: text;
+        /* 只顯示文字部分的背景 */
+        -webkit-text-fill-color: transparent;
+        /* 文字填充透明，讓背景顯示出來 */
+        background-clip: text;
+        /* 標準屬性 (部分瀏覽器支援) */
+    }
+
+    .hero h3 {
+        color: var(--gray-300);
+    }
+
+    .hero .button {
+        display: inline-block;
+        padding: 12px 48px;
+        background-color: var(--primary-500);
+        color: var(--white-);
+    }
+
+    .hero .button:hover {
+        background-color: var(--primary-600);
+    }
+
+
+    .hero .button h6 {
+        display: inline;
+    }
+
+    /* hero end */
+
+    /* preview */
+    .preview {
+        padding: var(--padding-y) var(--padding-x);
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-xxl);
+    }
+
+    .preview h5 {
+        color: var(--gray-300);
+    }
+
+    .preview p {
+        color: var(--gray-200);
+    }
+
+    .preview small {
+        color: var(--green-);
+    }
+
+    .preview svg {
+        color: var(--primary-500);
+    }
+
+    .preview-title {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-s);
+    }
+
+    .preview-card-layout {
+        gap: var(--space-m);
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between
+    }
+
+    .preview-card {
+        padding: 36px;
+        background-color: var(--white-);
+        border-radius: var(--card-border-radius);
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        gap: var(--space-m);
+    }
+
+    .preview-card-title {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    /* preview end */
+
+    /* quick action */
+    .quick-action-layout {
+        padding: var(--padding-y) var(--padding-x);
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-xl);
+
+    }
+
+    .quick-action-title {
+        display: flex;
+        align-items: center;
+        gap: var(--space-s);
+    }
+
+    .quick-action-title svg {
+        color: var(--primary-500);
+    }
+
+    .quick-action-card-item {
+        display: flex;
+        gap: var(--space-m);
+        justify-content: space-between;
+    }
+
+    .quick-action-card {
+        padding: 36px;
+        background-color: var(--primary-500);
+        border-radius: var(--card-border-radius);
+        color: var(--white-);
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        gap: var(--space-xl);
+    }
+
+    .quick-action-card:hover {
+        background-color: var(--primary-600);
+    }
+
+    .quick-action-icon {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .mode {
+        background-color: rgba(255, 255, 255, 0.3);
+        padding: 2px 12px;
+        border-radius: var(--button-border-radius);
+    }
+
+    .quick-action-body {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-s);
+    }
+
+    /* quick action end */
+
+    /* shop health */
+    .sale {
+        padding: var(--padding-y) var(--padding-x);
+        display: flex;
+        justify-content: space-between;
+        gap: 26px;
+    }
+
+    .shop-health-layout {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-l);
+        padding: 36px;
+        background-color: var(--white-);
+        border-radius: var(--card-border-radius);
+    }
+
+    .shop-health-title {
+        display: flex;
+        gap: var(--space-s);
+    }
+
+    .shop-health-title svg {
+        color: var(--green-);
+    }
+
+    .shop-health-body-layout {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-m);
+    }
+
+    .shop-health-body-layout svg {
+        color: var(--primary-500);
+    }
+
+    .shop-health-body {
+        display: flex;
+        gap: var(--space-m);
+    }
+
+    .shop-health-text {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .shop-health-text small {
+        color: var(--gray-300);
+    }
+
+    .shop-health-layout .button {
+        background-color: var(--primary-500);
+        color: var(--white-);
+        text-align: center;
+        padding: 12px 48px;
+        width: 240px;
+    }
+
+    .shop-health-layout .button:hover {
+        background-color: var(--primary-600);
+    }
+
+    .bar-chart-layout {
+        padding: 36px;
+        background-color: var(--white-);
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-l);
+        border-radius: var(--card-border-radius);
+    }
+
+    .bar-chart-img{
+        width: 100%;
+    }
+
+    /* shop health end */
+}
+
+
+/* 平板 */
+@media (min-width: 769px) and (max-width: 1023px) {
+    header {
+        height: 96px;
+        background-color: var(--white-);
+        box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.05);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 16px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .logo {
+        height: 28px;
+    }
+
+    .menu-icon {
+        display: none;
+        align-items: center;
+        gap: var(--space-m);
+    }
+
+    .user {
+        display: none;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .user-picture img {
+        height: 28px;
+        width: 28px;
+        border-radius: 50px;
+        object-fit: cover;
+    }
+
+    /* header end */
+
+    /* sidebar */
+    .sidebar {
+        display: none;
+    }
+    /* sidebar end */
+
+
+    /* hero */
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--space-xxl);
+        padding: 60px 16px;
+        text-align: center;
+        flex: 1;
+        /* 告訴瀏覽器：「這個元素自動撐滿父容器剩下的空間，並可以收縮」。 */
+    }
+
+    .hero h1 {
+        background: var(--linear-primary);
+        /* 漸層背景 */
+        -webkit-background-clip: text;
+        /* 只顯示文字部分的背景 */
+        -webkit-text-fill-color: transparent;
+        /* 文字填充透明，讓背景顯示出來 */
+        background-clip: text;
+        /* 標準屬性 (部分瀏覽器支援) */
+    }
+
+    .hero h3 {
+        color: var(--gray-300);
+    }
+
+    .hero .button {
+        display: inline-block;
+        padding: 12px 48px;
+        background-color: var(--primary-500);
+        color: var(--white-);
+    }
+
+    .hero .button:hover {
+        background-color: var(--primary-600);
+    }
+
+
+    .hero .button h6 {
+        display: inline;
+    }
+
+    /* hero end */
+
+    /* preview */
+    .preview {
+        padding: 60px 16px;
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-xxl);
+    }
+
+    .preview h5 {
+        color: var(--gray-300);
+    }
+
+    .preview p {
+        color: var(--gray-200);
+    }
+
+    .preview small {
+        color: var(--green-);
+    }
+
+    .preview svg {
+        color: var(--primary-500);
+    }
+
+    .preview-title {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-s);
+    }
+
+    .preview-card-layout {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-m);
+    }
+    
+    .preview-card {
+        box-sizing: border-box;
+        padding: 36px;
+        background-color: var(--white-);
+        border-radius: var(--card-border-radius);
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-m);
+    
+        width: calc(50% - var(--space-m) / 2);
+    }
+    
+
+    .preview-card-title {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    /* preview end */
+
+    /* quick action */
+    .quick-action-layout {
+        padding: 60px 16px;
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-xl);
+
+    }
+
+    .quick-action-title {
+        display: flex;
+        align-items: center;
+        gap: var(--space-s);
+    }
+
+    .quick-action-title svg {
+        color: var(--primary-500);
+    }
+
+    .quick-action-card-item {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-m);
+        justify-content: space-between;
+    }
+
+    .quick-action-card {
+        padding: 36px;
+        background-color: var(--primary-500);
+        border-radius: var(--card-border-radius);
+        color: var(--white-);
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        gap: var(--space-xl);
+    }
+
+    .quick-action-card:hover {
+        background-color: var(--primary-600);
+    }
+
+    .quick-action-icon {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .mode {
+        background-color: rgba(255, 255, 255, 0.3);
+        padding: 2px 12px;
+        border-radius: var(--button-border-radius);
+    }
+
+    .quick-action-body {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-s);
+    }
+
+    /* quick action end */
+
+    /* shop health */
+    .sale {
+        padding: 60px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 26px;
+    }
+
+    .shop-health-layout {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-l);
+        padding: 36px;
+        background-color: var(--white-);
+        border-radius: var(--card-border-radius);
+    }
+
+    .shop-health-title {
+        display: flex;
+        gap: var(--space-s);
+    }
+
+    .shop-health-title svg {
+        color: var(--green-);
+    }
+
+    .shop-health-body-layout {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-m);
+    }
+
+    .shop-health-body-layout svg {
+        color: var(--primary-500);
+    }
+
+    .shop-health-body {
+        display: flex;
+        gap: var(--space-m);
+    }
+
+    .shop-health-text {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .shop-health-text small {
+        color: var(--gray-300);
+    }
+
+    .shop-health-layout .button {
+        background-color: var(--primary-500);
+        color: var(--white-);
+        text-align: center;
+        padding: 12px 48px;
+    }
+
+    .shop-health-layout .button:hover {
+        background-color: var(--primary-600);
+    }
+
+    .bar-chart-layout {
+        padding: 36px;
+        background-color: var(--white-);
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-l);
+        border-radius: var(--card-border-radius);
+    }
+
+    .bar-chart-img img{
+        width: 100%;
+    }
+
+    /* shop health end */
+
+}
+
+/* 手機 */
+@media (max-width: 768px) {
+    header {
+        height: 96px;
+        background-color: var(--white-);
+        box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.05);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 16px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .logo {
+        height: 28px;
+    }
+
+    .menu-icon {
+        display: none;
+        align-items: center;
+        gap: var(--space-m);
+    }
+
+    .user {
+        display: none;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .user-picture img {
+        height: 28px;
+        width: 28px;
+        border-radius: 50px;
+        object-fit: cover;
+    }
+
+    /* header end */
+
+    /* sidebar */
+    .sidebar {
+        display: none;
+    }
+    /* sidebar end */
+
+
+    /* hero */
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--space-xxl);
+        padding: 60px 16px;
+        text-align: center;
+        flex: 1;
+        /* 告訴瀏覽器：「這個元素自動撐滿父容器剩下的空間，並可以收縮」。 */
+    }
+
+    .hero h1 {
+        font-size: 44px;
+        background: var(--linear-primary);
+        /* 漸層背景 */
+        -webkit-background-clip: text;
+        /* 只顯示文字部分的背景 */
+        -webkit-text-fill-color: transparent;
+        /* 文字填充透明，讓背景顯示出來 */
+        background-clip: text;
+        /* 標準屬性 (部分瀏覽器支援) */
+    }
+
+    .hero h3 {
+        color: var(--gray-300);
+        font-size: 24px;
+    }
+
+    .hero .button {
+        display: inline-block;
+        padding: 12px 48px;
+        background-color: var(--primary-500);
+        color: var(--white-);
+    }
+
+    .hero .button:hover {
+        background-color: var(--primary-600);
+    }
+
+
+    .hero .button h6 {
+        display: inline;
+    }
+
+    /* hero end */
+
+    /* preview */
+    .preview {
+        padding: 60px 16px;
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-xxl);
+    }
+
+    .preview h5 {
+        color: var(--gray-300);
+    }
+
+    .preview p {
+        color: var(--gray-200);
+    }
+
+    .preview small {
+        color: var(--green-);
+    }
+
+    .preview svg {
+        color: var(--primary-500);
+    }
+
+    .preview-title {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-s);
+    }
+
+    .preview-card-layout {
+        gap: var(--space-m);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between
+    }
+
+    .preview-card {
+        padding: 36px;
+        background-color: var(--white-);
+        border-radius: var(--card-border-radius);
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        gap: var(--space-m);
+    }
+
+    .preview-card-title {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    /* preview end */
+
+    /* quick action */
+    .quick-action-layout {
+        padding: 60px 16px;
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-xl);
+
+    }
+
+    .quick-action-title {
+        display: flex;
+        align-items: center;
+        gap: var(--space-s);
+    }
+
+    .quick-action-title svg {
+        color: var(--primary-500);
+    }
+
+    .quick-action-card-item {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-m);
+        justify-content: space-between;
+    }
+
+    .quick-action-card {
+        padding: 36px;
+        background-color: var(--primary-500);
+        border-radius: var(--card-border-radius);
+        color: var(--white-);
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        gap: var(--space-xl);
+    }
+
+    .quick-action-card:hover {
+        background-color: var(--primary-600);
+    }
+
+    .quick-action-icon {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .mode {
+        background-color: rgba(255, 255, 255, 0.3);
+        padding: 2px 12px;
+        border-radius: var(--button-border-radius);
+    }
+
+    .quick-action-body {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-s);
+    }
+
+    /* quick action end */
+
+    /* shop health */
+    .sale {
+        padding: 60px 16px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 26px;
+    }
+
+    .shop-health-layout {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-l);
+        padding: 36px;
+        background-color: var(--white-);
+        border-radius: var(--card-border-radius);
+    }
+
+    .shop-health-title {
+        display: flex;
+        gap: var(--space-s);
+    }
+
+    .shop-health-title svg {
+        color: var(--green-);
+    }
+
+    .shop-health-body-layout {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-m);
+    }
+
+    .shop-health-body-layout svg {
+        color: var(--primary-500);
+    }
+
+    .shop-health-body {
+        display: flex;
+        gap: var(--space-m);
+    }
+
+    .shop-health-text {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .shop-health-text small {
+        color: var(--gray-300);
+    }
+
+    .shop-health-layout .button {
+        background-color: var(--primary-500);
+        color: var(--white-);
+        text-align: center;
+        padding: 12px 48px;
+    }
+
+    .shop-health-layout .button:hover {
+        background-color: var(--primary-600);
+    }
+
+    .bar-chart-layout {
+        padding: 36px;
+        background-color: var(--white-);
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-l);
+        border-radius: var(--card-border-radius);
+    }
+
+    .bar-chart-img img{
+        width: 100%;
+    }
+
+    /* shop health end */
+}
